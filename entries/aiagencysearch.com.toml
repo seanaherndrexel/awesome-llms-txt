@@ -1,0 +1,7 @@
+name = "AI Agency Search"
+site = "https://aiagencysearch.com"
+llms_txt_url = "https://aiagencysearch.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Free directory of AI agencies searchable by service and city, with a counted report on agency rates and team sizes."
+maintainer = false
